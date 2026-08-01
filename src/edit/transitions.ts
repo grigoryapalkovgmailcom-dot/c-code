@@ -38,7 +38,7 @@ export const transition = (
       return {
         style: {
           transform: `translateX(${(1 - e) * 100}%)`,
-          filter: `blur(${(1 - e) * 26}px)`,
+          filter: `blur(${(1 - e) * 14}px)`,
         },
         overlay: "none",
       };
@@ -47,7 +47,7 @@ export const transition = (
       return {
         style: {
           transform: `translateX(${-(1 - e) * 100}%)`,
-          filter: `blur(${(1 - e) * 26}px)`,
+          filter: `blur(${(1 - e) * 14}px)`,
         },
         overlay: "none",
       };
@@ -62,7 +62,7 @@ export const transition = (
       return {
         style: {
           transform: `scale(${1 + (1 - e) * 1.6})`,
-          filter: `blur(${(1 - e) * 22}px)`,
+          filter: `blur(${(1 - e) * 12}px)`,
           opacity: Math.min(1, p * 4),
         },
         overlay: "none",
